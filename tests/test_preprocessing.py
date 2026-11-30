@@ -110,7 +110,7 @@ def test_preprocessor_handles_missing_and_unseen_categories() -> None:
     test_df = df.iloc[15:][feature_cols].copy()
 
     test_df.loc[test_df.index[0], "bmi"] = np.nan
-    test_df.loc[test_df.index[1], "alcohol_consumption"] = np.nan
+    test_df.loc[test_df.index[1], "alcohol_consumption"] = ""
     test_df.loc[test_df.index[2], "city"] = "UnseenTestCity"
     test_df.loc[test_df.index[3], "diet_type"] = "Keto"
 

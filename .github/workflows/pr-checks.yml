@@ -1,0 +1,55 @@
+name: Pull Request CI Checks
+
+on:
+  pull_request:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  ci-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run data validation
+        run: python -m src.data_validation
+
+      - name: Train and export artifacts (smoke check)
+        run: |
+          python -m src.train
+          python -m src.evaluate
+          python -m src.export_artifacts --output-dir web/public/artifacts
+
+      - name: Run pytest suite
+        run: pytest tests/ -v
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install web dependencies and build
+        working-directory: web
+        env:
+          VITE_BASE_PATH: /diabetes-risk-prediction/
+        run: |
+          npm ci
+          npm run build

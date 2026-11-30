@@ -1,0 +1,150 @@
+{
+  "explainer_type": "TreeExplainer",
+  "sample_size": 3000,
+  "global_importance": [
+    {
+      "feature": "fasting_blood_sugar",
+      "feature_type": "numeric",
+      "mean_abs_shap": 0.778004,
+      "normalized_importance": 0.42501,
+      "directional_corr": 0.9018,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "hba1c_level",
+      "feature_type": "numeric",
+      "mean_abs_shap": 0.557743,
+      "normalized_importance": 0.30469,
+      "directional_corr": 0.8609,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "age",
+      "feature_type": "numeric",
+      "mean_abs_shap": 0.205702,
+      "normalized_importance": 0.11237,
+      "directional_corr": 0.9584,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "bmi",
+      "feature_type": "numeric",
+      "mean_abs_shap": 0.102389,
+      "normalized_importance": 0.05593,
+      "directional_corr": 0.9468,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "family_history_diabetes",
+      "feature_type": "categorical",
+      "mean_abs_shap": 0.079595,
+      "normalized_importance": 0.04348,
+      "directional_corr": null,
+      "direction": "categorical"
+    },
+    {
+      "feature": "waist_circumference_cm",
+      "feature_type": "numeric",
+      "mean_abs_shap": 0.047025,
+      "normalized_importance": 0.02569,
+      "directional_corr": 0.8634,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "blood_pressure_systolic",
+      "feature_type": "numeric",
+      "mean_abs_shap": 0.013569,
+      "normalized_importance": 0.00741,
+      "directional_corr": 0.411,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "city",
+      "feature_type": "categorical",
+      "mean_abs_shap": 0.011742,
+      "normalized_importance": 0.00641,
+      "directional_corr": null,
+      "direction": "categorical"
+    },
+    {
+      "feature": "blood_pressure_diastolic",
+      "feature_type": "numeric",
+      "mean_abs_shap": 0.008939,
+      "normalized_importance": 0.00488,
+      "directional_corr": 0.5235,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "physical_activity_level",
+      "feature_type": "categorical",
+      "mean_abs_shap": 0.005562,
+      "normalized_importance": 0.00304,
+      "directional_corr": null,
+      "direction": "categorical"
+    },
+    {
+      "feature": "hours_sleep_per_night",
+      "feature_type": "numeric",
+      "mean_abs_shap": 0.004628,
+      "normalized_importance": 0.00253,
+      "directional_corr": 0.5531,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "stress_level",
+      "feature_type": "numeric",
+      "mean_abs_shap": 0.004096,
+      "normalized_importance": 0.00224,
+      "directional_corr": -0.4776,
+      "direction": "decreases_risk"
+    },
+    {
+      "feature": "income_bracket",
+      "feature_type": "categorical",
+      "mean_abs_shap": 0.003948,
+      "normalized_importance": 0.00216,
+      "directional_corr": null,
+      "direction": "categorical"
+    },
+    {
+      "feature": "diet_type",
+      "feature_type": "categorical",
+      "mean_abs_shap": 0.002967,
+      "normalized_importance": 0.00162,
+      "directional_corr": null,
+      "direction": "categorical"
+    },
+    {
+      "feature": "alcohol_consumption",
+      "feature_type": "categorical",
+      "mean_abs_shap": 0.001745,
+      "normalized_importance": 0.00095,
+      "directional_corr": null,
+      "direction": "categorical"
+    },
+    {
+      "feature": "smoking_status",
+      "feature_type": "categorical",
+      "mean_abs_shap": 0.001696,
+      "normalized_importance": 0.00093,
+      "directional_corr": null,
+      "direction": "categorical"
+    },
+    {
+      "feature": "gender",
+      "feature_type": "categorical",
+      "mean_abs_shap": 0.001194,
+      "normalized_importance": 0.00065,
+      "directional_corr": null,
+      "direction": "categorical"
+    }
+  ],
+  "top_drivers": [
+    "fasting_blood_sugar",
+    "hba1c_level",
+    "age",
+    "bmi",
+    "family_history_diabetes"
+  ],
+  "notes": "SHAP values are aggregated across one-hot encoded levels back to parent features. Directional correlation reflects whether higher numeric values push elevated risk (Moderate + High) upward."
+}

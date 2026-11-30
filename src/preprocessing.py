@@ -48,6 +48,10 @@ def clean_raw_data(df: pd.DataFrame) -> pd.DataFrame:
         if col in cleaned.columns:
             cleaned[col] = pd.to_numeric(cleaned[col], errors="coerce").astype(np.float64)
 
+    for col in CATEGORICAL_FEATURES:
+        if col in cleaned.columns:
+            cleaned[col] = cleaned[col].fillna("").astype(str)
+
     return cleaned
 
 
@@ -103,7 +107,7 @@ def build_preprocessor(
     if cat_cols:
         categorical_pipeline = Pipeline(
             steps=[
-                ("imputer", SimpleImputer(strategy="most_frequent")),
+                ("imputer", SimpleImputer(missing_values="", strategy="most_frequent")),
                 ("onehot", OneHotEncoder(handle_unknown="ignore", sparse_output=False)),
             ]
         )

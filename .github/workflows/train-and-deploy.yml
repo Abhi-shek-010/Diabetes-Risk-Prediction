@@ -47,7 +47,7 @@ jobs:
         run: python -m src.export_artifacts --output-dir web/public/artifacts
 
       - name: Run Python & ONNX parity tests
-        run: pytest tests/ -v
+        run: python -m pytest tests/ -v
 
       - name: Set up Node.js 20
         uses: actions/setup-node@v4

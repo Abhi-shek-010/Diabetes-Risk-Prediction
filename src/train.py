@@ -488,8 +488,12 @@ def run_training(
             "roc_auc_ovr_macro": cal_m["roc_auc_ovr_macro"],
         }
         # Keep calibration only if it meaningfully improves both Brier and ECE
+        # AND does not break skl2onnx / TreeExplainer exportability (XGBoost/LightGBM
+        # wrapped in CalibratedClassifierCV are not supported by onnxmltools/TreeExplainer).
+        onnx_safe_cal = winner_entry["family"] not in {"xgboost", "lightgbm"}
         if (
-            cal_m["brier_score_multiclass"] < best_brier - 1e-4
+            onnx_safe_cal
+            and cal_m["brier_score_multiclass"] < best_brier - 1e-4
             and cal_m["elevated_ece"] <= best_ece
         ):
             best_cal_method = method

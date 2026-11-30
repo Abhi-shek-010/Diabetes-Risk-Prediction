@@ -243,7 +243,11 @@ def _compute_shap_summary(model: Any, X_test: pd.DataFrame) -> dict[str, Any]:
     X_trans = preprocessor.transform(X_test)
     feature_names_out = list(preprocessor.get_feature_names_out())
 
-    explainer = shap.TreeExplainer(classifier)
+    explainer_target = classifier
+    if hasattr(classifier, "calibrated_classifiers_") and classifier.calibrated_classifiers_:
+        explainer_target = classifier.calibrated_classifiers_[0].estimator
+
+    explainer = shap.TreeExplainer(explainer_target)
     shap_vals = explainer.shap_values(X_trans)
 
     # Normalize multiclass SHAP output to (N, F, C)

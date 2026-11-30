@@ -1,0 +1,1289 @@
+{
+  "dataset": {
+    "rows": 15000,
+    "cols": 19,
+    "duplicate_count": 0,
+    "duplicate_rows_excluding_id": 0,
+    "drop_cols": [
+      "patient_id"
+    ],
+    "numeric_feature_count": 9,
+    "categorical_feature_count": 8
+  },
+  "target": {
+    "column": "diabetes_risk",
+    "classes": [
+      "Low",
+      "Moderate",
+      "High"
+    ],
+    "class_counts": {
+      "Low": 9000,
+      "Moderate": 3750,
+      "High": 2250
+    },
+    "class_percentages": {
+      "Low": 60.0,
+      "Moderate": 25.0,
+      "High": 15.0
+    }
+  },
+  "anomalies": {
+    "exact_duplicate_rows": 0,
+    "duplicate_rows_excluding_id": 0,
+    "zero_as_missing_counts": {
+      "age": 0,
+      "bmi": 0,
+      "hours_sleep_per_night": 0,
+      "fasting_blood_sugar": 0,
+      "hba1c_level": 0,
+      "blood_pressure_systolic": 0,
+      "blood_pressure_diastolic": 0,
+      "waist_circumference_cm": 0
+    },
+    "negative_counts": {},
+    "out_of_bounds_counts": {},
+    "diastolic_ge_systolic_count": 2,
+    "missing_summary": {
+      "smoking_status": {
+        "count": 472,
+        "pct": 3.1467
+      },
+      "alcohol_consumption": {
+        "count": 3788,
+        "pct": 25.2533
+      },
+      "income_bracket": {
+        "count": 463,
+        "pct": 3.0867
+      }
+    }
+  },
+  "numeric_features": {
+    "age": {
+      "min": 18.0,
+      "max": 80.0,
+      "mean": 44.3337,
+      "median": 45.0,
+      "std": 10.3838,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "zero_as_missing_count": 0,
+      "histogram": {
+        "bin_edges": [
+          18.0,
+          22.1333,
+          26.2667,
+          30.4,
+          34.5333,
+          38.6667,
+          42.8,
+          46.9333,
+          51.0667,
+          55.2,
+          59.3333,
+          63.4667,
+          67.6,
+          71.7333,
+          75.8667,
+          80.0
+        ],
+        "total_counts": [
+          469,
+          439,
+          659,
+          1040,
+          1455,
+          1906,
+          2321,
+          2817,
+          1838,
+          1192,
+          582,
+          225,
+          47,
+          9,
+          1
+        ],
+        "counts_by_class": {
+          "Low": [
+            398,
+            366,
+            541,
+            783,
+            1058,
+            1303,
+            1439,
+            1503,
+            860,
+            473,
+            185,
+            74,
+            15,
+            2,
+            0
+          ],
+          "Moderate": [
+            60,
+            48,
+            86,
+            180,
+            249,
+            386,
+            587,
+            833,
+            592,
+            421,
+            207,
+            82,
+            17,
+            2,
+            0
+          ],
+          "High": [
+            11,
+            25,
+            32,
+            77,
+            148,
+            217,
+            295,
+            481,
+            386,
+            298,
+            190,
+            69,
+            15,
+            5,
+            1
+          ]
+        }
+      }
+    },
+    "bmi": {
+      "min": 15.0,
+      "max": 40.8,
+      "mean": 23.0623,
+      "median": 22.7,
+      "std": 4.0464,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "zero_as_missing_count": 0,
+      "histogram": {
+        "bin_edges": [
+          15.0,
+          16.72,
+          18.44,
+          20.16,
+          21.88,
+          23.6,
+          25.32,
+          27.04,
+          28.76,
+          30.48,
+          32.2,
+          33.92,
+          35.64,
+          37.36,
+          39.08,
+          40.8
+        ],
+        "total_counts": [
+          606,
+          1167,
+          1981,
+          2524,
+          2465,
+          2235,
+          1617,
+          1059,
+          629,
+          357,
+          212,
+          84,
+          42,
+          16,
+          6
+        ],
+        "counts_by_class": {
+          "Low": [
+            496,
+            906,
+            1434,
+            1739,
+            1500,
+            1259,
+            790,
+            442,
+            236,
+            125,
+            55,
+            10,
+            5,
+            2,
+            1
+          ],
+          "Moderate": [
+            74,
+            192,
+            373,
+            534,
+            623,
+            624,
+            494,
+            372,
+            199,
+            128,
+            81,
+            33,
+            18,
+            4,
+            1
+          ],
+          "High": [
+            36,
+            69,
+            174,
+            251,
+            342,
+            352,
+            333,
+            245,
+            194,
+            104,
+            76,
+            41,
+            19,
+            10,
+            4
+          ]
+        }
+      }
+    },
+    "hours_sleep_per_night": {
+      "min": 3.0,
+      "max": 12.0,
+      "mean": 7.3099,
+      "median": 7.0,
+      "std": 1.1094,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "zero_as_missing_count": 0,
+      "histogram": {
+        "bin_edges": [
+          3.0,
+          3.6,
+          4.2,
+          4.8,
+          5.4,
+          6.0,
+          6.6,
+          7.2,
+          7.8,
+          8.4,
+          9.0,
+          9.6,
+          10.2,
+          10.8,
+          11.4,
+          12.0
+        ],
+        "total_counts": [
+          3,
+          53,
+          46,
+          529,
+          367,
+          2665,
+          4197,
+          1192,
+          3648,
+          612,
+          1395,
+          257,
+          18,
+          17,
+          1
+        ],
+        "counts_by_class": {
+          "Low": [
+            2,
+            34,
+            27,
+            295,
+            208,
+            1553,
+            2442,
+            726,
+            2249,
+            384,
+            888,
+            165,
+            13,
+            14,
+            0
+          ],
+          "Moderate": [
+            0,
+            11,
+            13,
+            138,
+            107,
+            668,
+            1116,
+            286,
+            875,
+            147,
+            322,
+            60,
+            4,
+            2,
+            1
+          ],
+          "High": [
+            1,
+            8,
+            6,
+            96,
+            52,
+            444,
+            639,
+            180,
+            524,
+            81,
+            185,
+            32,
+            1,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "stress_level": {
+      "min": 1.0,
+      "max": 10.0,
+      "mean": 5.9412,
+      "median": 6.0,
+      "std": 2.1484,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "zero_as_missing_count": 0,
+      "histogram": {
+        "bin_edges": [
+          1.0,
+          1.6,
+          2.2,
+          2.8,
+          3.4,
+          4.0,
+          4.6,
+          5.2,
+          5.8,
+          6.4,
+          7.0,
+          7.6,
+          8.2,
+          8.8,
+          9.4,
+          10.0
+        ],
+        "total_counts": [
+          351,
+          534,
+          0,
+          1120,
+          0,
+          1802,
+          2454,
+          0,
+          2665,
+          0,
+          2445,
+          1725,
+          0,
+          1084,
+          820
+        ],
+        "counts_by_class": {
+          "Low": [
+            248,
+            363,
+            0,
+            757,
+            0,
+            1186,
+            1519,
+            0,
+            1594,
+            0,
+            1377,
+            977,
+            0,
+            567,
+            412
+          ],
+          "Moderate": [
+            73,
+            105,
+            0,
+            239,
+            0,
+            374,
+            583,
+            0,
+            679,
+            0,
+            670,
+            476,
+            0,
+            302,
+            249
+          ],
+          "High": [
+            30,
+            66,
+            0,
+            124,
+            0,
+            242,
+            352,
+            0,
+            392,
+            0,
+            398,
+            272,
+            0,
+            215,
+            159
+          ]
+        }
+      }
+    },
+    "fasting_blood_sugar": {
+      "min": 72.0,
+      "max": 400.0,
+      "mean": 168.7899,
+      "median": 165.0,
+      "std": 38.3658,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "zero_as_missing_count": 0,
+      "histogram": {
+        "bin_edges": [
+          72.0,
+          93.8667,
+          115.7333,
+          137.6,
+          159.4667,
+          181.3333,
+          203.2,
+          225.0667,
+          246.9333,
+          268.8,
+          290.6667,
+          312.5333,
+          334.4,
+          356.2667,
+          378.1333,
+          400.0
+        ],
+        "total_counts": [
+          68,
+          1103,
+          1517,
+          3651,
+          3936,
+          2430,
+          1212,
+          533,
+          289,
+          140,
+          59,
+          32,
+          15,
+          7,
+          8
+        ],
+        "counts_by_class": {
+          "Low": [
+            68,
+            1103,
+            1501,
+            3275,
+            2337,
+            624,
+            87,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Moderate": [
+            0,
+            0,
+            16,
+            369,
+            1465,
+            1333,
+            475,
+            86,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "High": [
+            0,
+            0,
+            0,
+            7,
+            134,
+            473,
+            650,
+            442,
+            283,
+            140,
+            59,
+            32,
+            15,
+            7,
+            8
+          ]
+        }
+      }
+    },
+    "hba1c_level": {
+      "min": 4.8,
+      "max": 13.4,
+      "mean": 6.8784,
+      "median": 6.8,
+      "std": 0.8433,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "zero_as_missing_count": 0,
+      "histogram": {
+        "bin_edges": [
+          4.8,
+          5.3733,
+          5.9467,
+          6.52,
+          7.0933,
+          7.6667,
+          8.24,
+          8.8133,
+          9.3867,
+          9.96,
+          10.5333,
+          11.1067,
+          11.68,
+          12.2533,
+          12.8267,
+          13.4
+        ],
+        "total_counts": [
+          178,
+          1651,
+          3647,
+          3943,
+          3266,
+          1398,
+          562,
+          186,
+          105,
+          40,
+          12,
+          5,
+          5,
+          1,
+          1
+        ],
+        "counts_by_class": {
+          "Low": [
+            178,
+            1643,
+            3352,
+            2688,
+            1054,
+            82,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "Moderate": [
+            0,
+            8,
+            289,
+            1159,
+            1670,
+            564,
+            58,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "High": [
+            0,
+            0,
+            6,
+            96,
+            542,
+            752,
+            501,
+            184,
+            105,
+            40,
+            12,
+            5,
+            5,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "blood_pressure_systolic": {
+      "min": 80.0,
+      "max": 200.0,
+      "mean": 139.4962,
+      "median": 140.0,
+      "std": 12.6608,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "zero_as_missing_count": 0,
+      "histogram": {
+        "bin_edges": [
+          80.0,
+          88.0,
+          96.0,
+          104.0,
+          112.0,
+          120.0,
+          128.0,
+          136.0,
+          144.0,
+          152.0,
+          160.0,
+          168.0,
+          176.0,
+          184.0,
+          192.0,
+          200.0
+        ],
+        "total_counts": [
+          1,
+          2,
+          41,
+          197,
+          303,
+          1594,
+          3131,
+          4391,
+          3146,
+          847,
+          1100,
+          220,
+          24,
+          2,
+          1
+        ],
+        "counts_by_class": {
+          "Low": [
+            1,
+            2,
+            35,
+            153,
+            247,
+            1179,
+            2144,
+            2647,
+            1638,
+            386,
+            470,
+            87,
+            9,
+            1,
+            1
+          ],
+          "Moderate": [
+            0,
+            0,
+            4,
+            36,
+            39,
+            280,
+            659,
+            1112,
+            911,
+            275,
+            354,
+            72,
+            8,
+            0,
+            0
+          ],
+          "High": [
+            0,
+            0,
+            2,
+            8,
+            17,
+            135,
+            328,
+            632,
+            597,
+            186,
+            276,
+            61,
+            7,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "blood_pressure_diastolic": {
+      "min": 50.0,
+      "max": 120.0,
+      "mean": 86.2569,
+      "median": 88.0,
+      "std": 8.3865,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "zero_as_missing_count": 0,
+      "histogram": {
+        "bin_edges": [
+          50.0,
+          54.6667,
+          59.3333,
+          64.0,
+          68.6667,
+          73.3333,
+          78.0,
+          82.6667,
+          87.3333,
+          92.0,
+          96.6667,
+          101.3333,
+          106.0,
+          110.6667,
+          115.3333,
+          120.0
+        ],
+        "total_counts": [
+          1,
+          2,
+          54,
+          122,
+          795,
+          610,
+          4257,
+          1654,
+          4220,
+          1446,
+          1547,
+          150,
+          132,
+          6,
+          4
+        ],
+        "counts_by_class": {
+          "Low": [
+            0,
+            2,
+            41,
+            93,
+            580,
+            434,
+            2845,
+            1011,
+            2399,
+            780,
+            714,
+            61,
+            38,
+            1,
+            1
+          ],
+          "Moderate": [
+            1,
+            0,
+            9,
+            20,
+            151,
+            117,
+            910,
+            407,
+            1136,
+            393,
+            502,
+            50,
+            49,
+            3,
+            2
+          ],
+          "High": [
+            0,
+            0,
+            4,
+            9,
+            64,
+            59,
+            502,
+            236,
+            685,
+            273,
+            331,
+            39,
+            45,
+            2,
+            1
+          ]
+        }
+      }
+    },
+    "waist_circumference_cm": {
+      "min": 73.2,
+      "max": 148.2,
+      "mean": 100.2079,
+      "median": 99.3,
+      "std": 10.7603,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "zero_as_missing_count": 0,
+      "histogram": {
+        "bin_edges": [
+          73.2,
+          78.2,
+          83.2,
+          88.2,
+          93.2,
+          98.2,
+          103.2,
+          108.2,
+          113.2,
+          118.2,
+          123.2,
+          128.2,
+          133.2,
+          138.2,
+          143.2,
+          148.2
+        ],
+        "total_counts": [
+          88,
+          486,
+          1279,
+          2220,
+          2783,
+          2667,
+          2215,
+          1462,
+          900,
+          478,
+          239,
+          119,
+          46,
+          14,
+          4
+        ],
+        "counts_by_class": {
+          "Low": [
+            69,
+            398,
+            975,
+            1548,
+            1863,
+            1616,
+            1189,
+            701,
+            348,
+            192,
+            66,
+            28,
+            4,
+            3,
+            0
+          ],
+          "Moderate": [
+            14,
+            58,
+            213,
+            461,
+            617,
+            679,
+            632,
+            452,
+            307,
+            164,
+            86,
+            46,
+            15,
+            6,
+            0
+          ],
+          "High": [
+            5,
+            30,
+            91,
+            211,
+            303,
+            372,
+            394,
+            309,
+            245,
+            122,
+            87,
+            45,
+            27,
+            5,
+            4
+          ]
+        }
+      }
+    }
+  },
+  "categorical_features": {
+    "gender": {
+      "unique_count": 3,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "value_counts": {
+        "Male": 7664,
+        "Female": 7183,
+        "Other": 153
+      },
+      "counts_by_class": {
+        "Low": {
+          "Male": 4620,
+          "Female": 4288,
+          "Other": 92
+        },
+        "Moderate": {
+          "Male": 1915,
+          "Female": 1802,
+          "Other": 33
+        },
+        "High": {
+          "Male": 1129,
+          "Female": 1093,
+          "Other": 28
+        }
+      }
+    },
+    "city": {
+      "unique_count": 18,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "value_counts": {
+        "Mumbai": 2243,
+        "Delhi": 1737,
+        "Bengaluru": 1535,
+        "Hyderabad": 1227,
+        "Ahmedabad": 1039,
+        "Chennai": 933,
+        "Kolkata": 872,
+        "Pune": 756,
+        "Surat": 734,
+        "Jaipur": 627,
+        "Kanpur": 475,
+        "Nagpur": 462,
+        "Indore": 458,
+        "Lucknow": 457,
+        "Thane": 451,
+        "Bhopal": 399,
+        "Visakhapatnam": 307,
+        "Patna": 288
+      },
+      "counts_by_class": {
+        "Low": {
+          "Mumbai": 1360,
+          "Delhi": 980,
+          "Bengaluru": 938,
+          "Hyderabad": 705,
+          "Ahmedabad": 636,
+          "Kolkata": 562,
+          "Chennai": 541,
+          "Surat": 460,
+          "Pune": 443,
+          "Jaipur": 370,
+          "Kanpur": 285,
+          "Lucknow": 284,
+          "Thane": 277,
+          "Nagpur": 277,
+          "Indore": 276,
+          "Bhopal": 233,
+          "Visakhapatnam": 187,
+          "Patna": 186
+        },
+        "Moderate": {
+          "Mumbai": 549,
+          "Delhi": 472,
+          "Bengaluru": 389,
+          "Hyderabad": 315,
+          "Ahmedabad": 244,
+          "Chennai": 235,
+          "Kolkata": 211,
+          "Pune": 194,
+          "Surat": 161,
+          "Jaipur": 152,
+          "Kanpur": 132,
+          "Indore": 126,
+          "Nagpur": 124,
+          "Thane": 110,
+          "Lucknow": 109,
+          "Bhopal": 96,
+          "Visakhapatnam": 71,
+          "Patna": 60
+        },
+        "High": {
+          "Mumbai": 334,
+          "Delhi": 285,
+          "Bengaluru": 208,
+          "Hyderabad": 207,
+          "Ahmedabad": 159,
+          "Chennai": 157,
+          "Pune": 119,
+          "Surat": 113,
+          "Jaipur": 105,
+          "Kolkata": 99,
+          "Bhopal": 70,
+          "Lucknow": 64,
+          "Thane": 64,
+          "Nagpur": 61,
+          "Kanpur": 58,
+          "Indore": 56,
+          "Visakhapatnam": 49,
+          "Patna": 42
+        }
+      }
+    },
+    "family_history_diabetes": {
+      "unique_count": 2,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "value_counts": {
+        "No": 9756,
+        "Yes": 5244
+      },
+      "counts_by_class": {
+        "Low": {
+          "No": 6425,
+          "Yes": 2575
+        },
+        "Moderate": {
+          "No": 2115,
+          "Yes": 1635
+        },
+        "High": {
+          "No": 1216,
+          "Yes": 1034
+        }
+      }
+    },
+    "physical_activity_level": {
+      "unique_count": 3,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "value_counts": {
+        "Active": 5100,
+        "Sedentary": 4950,
+        "Moderate": 4950
+      },
+      "counts_by_class": {
+        "Low": {
+          "Active": 3576,
+          "Moderate": 2925,
+          "Sedentary": 2499
+        },
+        "Moderate": {
+          "Sedentary": 1411,
+          "Moderate": 1314,
+          "Active": 1025
+        },
+        "High": {
+          "Sedentary": 1040,
+          "Moderate": 711,
+          "Active": 499
+        }
+      }
+    },
+    "diet_type": {
+      "unique_count": 4,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "value_counts": {
+        "Non-Vegetarian": 8195,
+        "Vegetarian": 6074,
+        "Pescatarian": 445,
+        "Vegan": 286
+      },
+      "counts_by_class": {
+        "Low": {
+          "Non-Vegetarian": 4927,
+          "Vegetarian": 3640,
+          "Pescatarian": 273,
+          "Vegan": 160
+        },
+        "Moderate": {
+          "Non-Vegetarian": 2051,
+          "Vegetarian": 1521,
+          "Pescatarian": 107,
+          "Vegan": 71
+        },
+        "High": {
+          "Non-Vegetarian": 1217,
+          "Vegetarian": 913,
+          "Pescatarian": 65,
+          "Vegan": 55
+        }
+      }
+    },
+    "smoking_status": {
+      "unique_count": 3,
+      "missing_count": 472,
+      "missing_pct": 3.1467,
+      "value_counts": {
+        "Never": 10119,
+        "Current": 2946,
+        "Former": 1463
+      },
+      "counts_by_class": {
+        "Low": {
+          "Never": 6100,
+          "Current": 1762,
+          "Former": 864
+        },
+        "Moderate": {
+          "Never": 2474,
+          "Current": 756,
+          "Former": 391
+        },
+        "High": {
+          "Never": 1545,
+          "Current": 428,
+          "Former": 208
+        }
+      }
+    },
+    "alcohol_consumption": {
+      "unique_count": 3,
+      "missing_count": 3788,
+      "missing_pct": 25.2533,
+      "value_counts": {
+        "Never": 5616,
+        "Occasional": 4483,
+        "Regular": 1113
+      },
+      "counts_by_class": {
+        "Low": {
+          "Never": 3380,
+          "Occasional": 2678,
+          "Regular": 661
+        },
+        "Moderate": {
+          "Never": 1388,
+          "Occasional": 1137,
+          "Regular": 274
+        },
+        "High": {
+          "Never": 848,
+          "Occasional": 668,
+          "Regular": 178
+        }
+      }
+    },
+    "income_bracket": {
+      "unique_count": 3,
+      "missing_count": 463,
+      "missing_pct": 3.0867,
+      "value_counts": {
+        "Middle": 7305,
+        "High": 3844,
+        "Low": 3388
+      },
+      "counts_by_class": {
+        "Low": {
+          "Middle": 4439,
+          "High": 2209,
+          "Low": 2083
+        },
+        "Moderate": {
+          "Middle": 1838,
+          "High": 996,
+          "Low": 809
+        },
+        "High": {
+          "Middle": 1028,
+          "High": 639,
+          "Low": 496
+        }
+      }
+    }
+  },
+  "top_target_correlations": [
+    {
+      "feature": "fasting_blood_sugar",
+      "pearson_r": 0.7383,
+      "abs_pearson_r": 0.7383
+    },
+    {
+      "feature": "hba1c_level",
+      "pearson_r": 0.7339,
+      "abs_pearson_r": 0.7339
+    },
+    {
+      "feature": "bmi",
+      "pearson_r": 0.2887,
+      "abs_pearson_r": 0.2887
+    },
+    {
+      "feature": "age",
+      "pearson_r": 0.2866,
+      "abs_pearson_r": 0.2866
+    },
+    {
+      "feature": "waist_circumference_cm",
+      "pearson_r": 0.2676,
+      "abs_pearson_r": 0.2676
+    },
+    {
+      "feature": "blood_pressure_systolic",
+      "pearson_r": 0.2121,
+      "abs_pearson_r": 0.2121
+    },
+    {
+      "feature": "blood_pressure_diastolic",
+      "pearson_r": 0.1668,
+      "abs_pearson_r": 0.1668
+    },
+    {
+      "feature": "stress_level",
+      "pearson_r": 0.0997,
+      "abs_pearson_r": 0.0997
+    },
+    {
+      "feature": "hours_sleep_per_night",
+      "pearson_r": -0.0433,
+      "abs_pearson_r": 0.0433
+    }
+  ]
+}

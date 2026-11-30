@@ -10,8 +10,8 @@
       "colsample_bytree": 0.85
     },
     "calibration_method": "uncalibrated",
-    "trained_at_utc": "2026-11-30T10:46:28.248641+00:00",
-    "git_commit": "088c29d",
+    "trained_at_utc": "2026-11-30T12:57:27.113893+00:00",
+    "git_commit": "8aa2836",
     "train_rows": 12000,
     "test_rows": 3000,
     "target_col": "diabetes_risk",
@@ -32,7 +32,7 @@
       "name": "xgboost_default",
       "family": "xgboost",
       "use_sample_weight": false,
-      "cv_time_sec": 7.99,
+      "cv_time_sec": 9.37,
       "metrics": {
         "roc_auc_ovr_macro": 0.91401,
         "pr_auc_macro": 0.79627,
@@ -56,7 +56,7 @@
       "name": "random_forest_balanced",
       "family": "random_forest",
       "use_sample_weight": false,
-      "cv_time_sec": 7.5,
+      "cv_time_sec": 6.65,
       "metrics": {
         "roc_auc_ovr_macro": 0.91259,
         "pr_auc_macro": 0.79085,
@@ -80,7 +80,7 @@
       "name": "logistic_regression_balanced",
       "family": "logistic_regression",
       "use_sample_weight": false,
-      "cv_time_sec": 0.89,
+      "cv_time_sec": 1.77,
       "metrics": {
         "roc_auc_ovr_macro": 0.91157,
         "pr_auc_macro": 0.79073,
@@ -104,7 +104,7 @@
       "name": "lightgbm_default",
       "family": "lightgbm",
       "use_sample_weight": false,
-      "cv_time_sec": 14.89,
+      "cv_time_sec": 8.07,
       "metrics": {
         "roc_auc_ovr_macro": 0.90987,
         "pr_auc_macro": 0.78833,
@@ -128,7 +128,7 @@
       "name": "xgboost_balanced",
       "family": "xgboost",
       "use_sample_weight": true,
-      "cv_time_sec": 7.6,
+      "cv_time_sec": 5.45,
       "metrics": {
         "roc_auc_ovr_macro": 0.90878,
         "pr_auc_macro": 0.78725,
@@ -152,7 +152,7 @@
       "name": "lightgbm_balanced",
       "family": "lightgbm",
       "use_sample_weight": false,
-      "cv_time_sec": 14.75,
+      "cv_time_sec": 8.77,
       "metrics": {
         "roc_auc_ovr_macro": 0.90675,
         "pr_auc_macro": 0.78463,
@@ -176,7 +176,7 @@
       "name": "hist_gradient_boosting_balanced",
       "family": "hist_gradient_boosting",
       "use_sample_weight": false,
-      "cv_time_sec": 43.81,
+      "cv_time_sec": 52.21,
       "metrics": {
         "roc_auc_ovr_macro": 0.90527,
         "pr_auc_macro": 0.78122,
